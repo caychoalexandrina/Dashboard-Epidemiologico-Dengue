@@ -66,3 +66,10 @@ Dashboard desarrollado como proyecto académico de análisis y visualización de
 ---
 
 📈 **Análisis de datos | Epidemiología | R | Shiny**
+
+5. Presiona **Commit changes…**
+6. Guarda los cambios en `main`.
+
+✨ **Esto no necesita subir ninguna imagen.** GitHub generará el diagrama visual automáticamente dentro de tu README y se verá mucho más profesional para mostrarle al profesor.
+
+Cuando lo pegues, mándame una captura y seguimos agregándole algo más creativo. ❤️

@@ -1,0 +1,1 @@
+Dashboard epidemiológico interactivo para analizar casos de dengue utilizando R y Shiny. Permite visualizar datos por resultado de diagnóstico, género y zona geográfica mediante gráficos dinámicos y filtros interactivos.

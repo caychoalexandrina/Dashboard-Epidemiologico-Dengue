@@ -63,13 +63,19 @@ Para ejecutar el dashboard localmente:
 
 Dashboard desarrollado como proyecto académico de análisis y visualización de datos epidemiológicos utilizando herramientas estadísticas y programación en R.
 
----
+---## 🔬 Flujo de análisis epidemiológico
+
+```mermaid
+flowchart TD
+    A["🦟 Base de datos de dengue"] --> B["📊 Procesamiento de datos en R"]
+    B --> C["🔍 Análisis epidemiológico"]
+    C --> D["👥 Distribución por género"]
+    C --> E["📍 Análisis por zona geográfica"]
+    C --> F["🧪 Resultados de diagnóstico"]
+    D --> G["📈 Visualización en Dashboard"]
+    E --> G
+    F --> G
+    G --> H["🧠 Interpretación de resultados"]
 
 📈 **Análisis de datos | Epidemiología | R | Shiny**
 
-5. Presiona **Commit changes…**
-6. Guarda los cambios en `main`.
-
-✨ **Esto no necesita subir ninguna imagen.** GitHub generará el diagrama visual automáticamente dentro de tu README y se verá mucho más profesional para mostrarle al profesor.
-
-Cuando lo pegues, mándame una captura y seguimos agregándole algo más creativo. ❤️
